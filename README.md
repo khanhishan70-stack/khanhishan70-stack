@@ -25,20 +25,25 @@
   <table align="center" cellspacing="0" cellpadding="0" style="width:100%;border-collapse:separate;border-spacing:12px;">
 
     <tr>
-      <td style="width:50%;vertical-align:top;background-color:#0F172A;border:1px solid rgba(34,211,238,0.18);border-radius:16px;padding:20px;text-align:left;">
+      <td style="width:50%;vertical-align:top;background-color:#0F172A;border:1px solid rgba(34,211,238,0.28);border-radius:16px;padding:20px;text-align:left;">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
-          <h3 style="margin:0;font-size:16px;font-weight:700;color:#F8FAFC;">Neo Browser</h3>
-          <span style="flex:0 0 auto;font-size:10px;letter-spacing:1px;padding:3px 10px;border-radius:99px;background-color:rgba(251,191,36,0.10);border:1px solid rgba(251,191,36,0.35);color:#FCD34D;">IN PROGRESS</span>
+          <h3 style="margin:0;font-size:16px;font-weight:700;color:#F8FAFC;">NEXORA Browser</h3>
+          <span style="flex:0 0 auto;font-size:10px;letter-spacing:1px;padding:3px 10px;border-radius:99px;background-color:rgba(34,211,238,0.12);border:1px solid rgba(34,211,238,0.45);color:#67E8F9;">LATEST &middot; v1.2.6</span>
         </div>
-        <p style="margin:0 0 14px;font-size:13px;line-height:1.7;color:#94A3B8;">A custom Electron-based browser with an AI side panel, modern interface, media &amp; download features, and performance monitoring.</p>
+        <p style="margin:0 0 10px;font-size:13px;line-height:1.7;color:#94A3B8;">A fast, AI-powered desktop browser with vertical tabs, the ESTA AI assistant, a LeetCode tutor, built-in productivity tools and one-click updates.</p>
+        <p style="margin:0 0 14px;font-size:12px;line-height:1.7;color:#7DD3FC;">Latest release v1.2.6 (17 Dec 2026): coloured Settings sections, smarter LeetCode Assistant answers, and faster one-click updates.</p>
         <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;">
           <span style="padding:4px 11px;border-radius:99px;background-color:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.22);font-size:11px;color:#7DD3FC;">Electron</span>
           <span style="padding:4px 11px;border-radius:99px;background-color:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.30);font-size:11px;color:#C4B5FD;">JavaScript</span>
-          <span style="padding:4px 11px;border-radius:99px;background-color:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.22);font-size:11px;color:#7DD3FC;">AI Panel</span>
+          <span style="padding:4px 11px;border-radius:99px;background-color:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.22);font-size:11px;color:#7DD3FC;">ESTA AI</span>
+          <span style="padding:4px 11px;border-radius:99px;background-color:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.22);font-size:11px;color:#7DD3FC;">Windows x64</span>
+          <span style="padding:4px 11px;border-radius:99px;background-color:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.30);font-size:11px;color:#C4B5FD;">v1.2.6</span>
         </div>
-        <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener" style="font-family:'Fira Code',Consolas,monospace;font-size:12px;color:#22D3EE;text-decoration:none;">repo &rarr;</a>
+        <a href="https://github.com/khanhishan70-stack/NEXORA-Browser" target="_blank" rel="noopener" style="font-family:'Fira Code',Consolas,monospace;font-size:12px;color:#22D3EE;text-decoration:none;">repo &rarr;</a>
         <span style="color:#334155;">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
-        <a href="YOUR_DEMO_URL" target="_blank" rel="noopener" style="font-family:'Fira Code',Consolas,monospace;font-size:12px;color:#8B5CF6;text-decoration:none;">demo &rarr;</a>
+        <a href="https://khanhishan70-stack.github.io/NEXORA-Browser/" target="_blank" rel="noopener" style="font-family:'Fira Code',Consolas,monospace;font-size:12px;color:#8B5CF6;text-decoration:none;">live site &rarr;</a>
+        <span style="color:#334155;">&nbsp;&nbsp;|&nbsp;&nbsp;</span>
+        <a href="https://github.com/khanhishan70-stack/NEXORA-Browser/releases/latest" target="_blank" rel="noopener" style="font-family:'Fira Code',Consolas,monospace;font-size:12px;color:#22D3EE;text-decoration:none;">download v1.2.6 &rarr;</a>
       </td>
 
       <td style="width:50%;vertical-align:top;background-color:#0F172A;border:1px solid rgba(139,92,246,0.18);border-radius:16px;padding:20px;text-align:left;">
